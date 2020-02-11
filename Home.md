@@ -1,5 +1,5 @@
 The R codes presented below performs hyperparameter optimization based on fisher information maximization.
-The codes utilize kitchenham effort estimation data set.
+The codes utilize kitchenham effort estimation data set. The hyperparameters of recurrent nn are obtained via fisher.
 
 library(fitdistrplus)
 library(logspline)
